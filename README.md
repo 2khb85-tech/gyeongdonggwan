@@ -4,6 +4,7 @@
 
 - 라이브 주소: https://2khb85-tech.github.io/gyeongdonggwan/
 - 저장소: https://github.com/2khb85-tech/gyeongdonggwan
+- 배포 상태: GitHub Pages `built` (2026-12-02 21:39 KST), HTTPS 적용
 - 기준일: 2026-12-02
 
 ## 파일
@@ -20,14 +21,14 @@
 
 ## 배포 (GitHub Pages)
 
+현재 `main` 브랜치 / 루트(`/`)에서 legacy 빌드로 배포 중입니다. 파일을 고치면 `git push` 후 1분 안에 자동 반영됩니다.
+
 ```bash
 cd geo-site
-gh repo create 2khb85-tech/gyeongdonggwan --public --source . --push
-gh api -X POST repos/2khb85-tech/gyeongdonggwan/pages \
-  -f "build_type=legacy" -f "source[branch]=main" -f "source[path]=/"
+git add -A && git commit -m "..." && git push
 ```
 
-이미 저장소가 있으면 `git add -A && git commit -m "..." && git push`.
+새 저장소에 처음 올릴 때:
 
 ## 주소 바꾸기 (자체 도메인을 붙일 때)
 
