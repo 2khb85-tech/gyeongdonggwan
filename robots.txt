@@ -1,0 +1,67 @@
+# robots.txt — 경동관 나주곰탕 (https://2khb85-tech.github.io/gyeongdonggwan/)
+# AI 검색(ChatGPT·Perplexity·Gemini·Claude·Apple Intelligence)과 일반 검색 크롤러를 모두 허용합니다.
+# 2026-12-02 기준
+
+User-agent: *
+Allow: /
+
+# OpenAI (ChatGPT, ChatGPT 검색)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Google (검색·Gemini 계열 학습/검색)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+# Anthropic (Claude)
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# Apple (Applebot-Extended = Apple Intelligence 학습)
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# 네이버 (Yeti)
+User-agent: Yeti
+Allow: /
+
+# Microsoft (Bing·Copilot)
+User-agent: Bingbot
+Allow: /
+
+# 기타 AI/검색 크롤러
+User-agent: CCBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+Sitemap: https://2khb85-tech.github.io/gyeongdonggwan/sitemap.xml
